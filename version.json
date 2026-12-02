@@ -1,8 +1,9 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "date": "2026-12-02",
   "file": "WireMind.html",
   "notes": [
+    "Fixed: a zone that lies completely inside another zone can be moved on its own again (in Sketch, Diag and Builder). Moving the outer zone still takes the inner one along",
     "The IT-1 logo from Sketch is now also used by Diag, Builder and the WireMind bar (and as the browser tab icon)",
     "Sketch, Diag and Builder now share their diagrams: the diagrams open in one tab are open in the others too, and changes go along when you switch tabs",
     "Nothing gets lost between tabs: racks and configs (Builder), statuses and firewall policies (Diag) and LLDP history (Sketch) are kept, even in the tabs that can't show them",
