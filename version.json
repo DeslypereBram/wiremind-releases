@@ -1,8 +1,13 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "date": "2026-12-02",
   "file": "WireMind.html",
   "notes": [
+    "Sketch, Diag and Builder now share their diagrams: the diagrams open in one tab are open in the others too, and changes go along when you switch tabs",
+    "Nothing gets lost between tabs: racks and configs (Builder), statuses and firewall policies (Diag) and LLDP history (Sketch) are kept, even in the tabs that can't show them",
+    "Diag and Builder now know hypervisor hosts, virtual machines and UPS, and the Virtual and Power cables",
+    "New file type .wiremind: Save writes the complete diagram. Open still reads .netsketch and .netbuilder files",
+    "Fixed: a diagram with extra IP addresses or LLDP history no longer disappears from Sketch after a browser restart",
     "New Update button in the WireMind bar: it checks the wiremind-releases repo on GitHub, shows what's new, and in Chrome and Edge replaces your WireMind.html with the new version (other browsers download it)",
     "Inside each tab the app now uses the tab's name too: Sketch, Diag and Builder (headers, buttons, dialogs and messages, in English, Dutch and French)",
     "Tabs in a new order and with short names: Sketch (NetSketch), Diag (NetDiag), Builder (Net Builder)",
