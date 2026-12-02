@@ -1,8 +1,11 @@
 {
-  "version": "1.4.2",
+  "version": "1.5.0",
   "date": "2026-12-02",
   "file": "WireMind.html",
   "notes": [
+    "Sketch now has the rack view from Builder: switch between Diagram and Rack at the top. Add racks, drag devices and accessories (patch panels, PDU, UPS…) into them, move them with the arrow keys, and set a device's rack and position in its panel",
+    "Racks are shared with Builder: a rack made in Sketch is in Builder too, and the other way round",
+    "The rack view in Sketch is in English, Dutch and French",
     "Fixed: a zone that lies completely inside another zone can be moved on its own again (in Sketch, Diag and Builder). Moving the outer zone still takes the inner one along",
     "The IT-1 logo from Sketch is now also used by Diag, Builder and the WireMind bar (and as the browser tab icon)",
     "Sketch, Diag and Builder now share their diagrams: the diagrams open in one tab are open in the others too, and changes go along when you switch tabs",
