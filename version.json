@@ -1,8 +1,10 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "date": "2026-12-02",
   "file": "WireMind.html",
   "notes": [
+    "The rack view (in Sketch and Builder) shows the cables between devices that are in a rack, from port to port, also between two racks. Copper is blue, fiber orange; HA and power cables are dashed",
+    "Click a cable in the rack view to see it in the panel; select a device to highlight its cables. A checkbox in the rack list turns the cables off",
     "Sketch now has the rack view from Builder: switch between Diagram and Rack at the top. Add racks, drag devices and accessories (patch panels, PDU, UPS…) into them, move them with the arrow keys, and set a device's rack and position in its panel",
     "Racks are shared with Builder: a rack made in Sketch is in Builder too, and the other way round",
     "The rack view in Sketch is in English, Dutch and French",
