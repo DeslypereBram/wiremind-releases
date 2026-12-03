@@ -1,8 +1,10 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "date": "2026-12-03",
   "file": "WireMind.html",
   "notes": [
+    "Collapsible side panels in Sketch, Diag and Builder: click the small arrow on the edge of a panel to fold it into a slim rail, and click the rail to open it again. Also with the keys [ (left) and ] (right), and \\ for both",
+    "Works in the diagram, rack and config views; WireMind remembers per tab which panels are folded",
     "Server models: pick a brand and model for a server. HPE ProLiant first (Gen12, Gen11, Gen10 Plus and Gen10, grouped by generation), plus Dell PowerEdge, Lenovo ThinkSystem and generic rack/tower servers",
     "Rack servers (DL…) take their real height in the rack (1U, 2U or 4U); tower servers (ML…, MicroServer) are not rack-mountable and stay out of the racks",
     "A server model brings its ports: the management port (iLO, iDRAC, XCC) and the network ports, so you can cable and patch them port by port in the rack view",
