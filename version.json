@@ -1,8 +1,11 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "date": "2026-12-03",
   "file": "WireMind.html",
   "notes": [
+    "Patch cords in the rack view (Sketch and Builder): click Connect ports (or press C), then a switch port and a patch panel port. Patch panel ports are numbered like a real panel and show when they are patched",
+    "Click a patch cord to change it to copper or fiber, give it a label or delete it; a patch panel lists its cords. Cords to a fiber panel are fiber",
+    "Cables in the rack view no longer run to a cable manager across another device: when something is in between, they take the gap under the device",
     "Zoom in the rack view (Sketch and Builder): the zoom bar at the bottom right (−, +, back to 100%, fit), Ctrl + mouse wheel, or the keys +, −, 0 and F. WireMind remembers the zoom level",
     "Cables in the rack view now run like in a tidy rack: from the port to the nearest cable manager (kabelgeleider), through it to a cable duct on the side of the rack, and over a cable tray to the next rack",
     "Devices right on top of each other get a short cord between them; two ports near the same cable manager get a straight cord through it; a rack without a cable manager uses the gap under each device",
