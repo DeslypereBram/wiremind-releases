@@ -1,8 +1,11 @@
 {
-  "version": "1.7.1",
+  "version": "1.8.0",
   "date": "2026-12-03",
   "file": "WireMind.html",
   "notes": [
+    "Server models: pick a brand and model for a server. HPE ProLiant first (Gen12, Gen11, Gen10 Plus and Gen10, grouped by generation), plus Dell PowerEdge, Lenovo ThinkSystem and generic rack/tower servers",
+    "Rack servers (DL…) take their real height in the rack (1U, 2U or 4U); tower servers (ML…, MicroServer) are not rack-mountable and stay out of the racks",
+    "A server model brings its ports: the management port (iLO, iDRAC, XCC) and the network ports, so you can cable and patch them port by port in the rack view",
     "Fixed: the rack view was empty after going to another tab (Diag, Builder) and back",
     "Patch cords in the rack view (Sketch and Builder): click Connect ports (or press C), then a switch port and a patch panel port. Patch panel ports are numbered like a real panel and show when they are patched",
     "Click a patch cord to change it to copper or fiber, give it a label or delete it; a patch panel lists its cords. Cords to a fiber panel are fiber",
