@@ -1,8 +1,9 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "2026-12-03",
   "file": "WireMind.html",
   "notes": [
+    "Zoom in the rack view (Sketch and Builder): the zoom bar at the bottom right (−, +, back to 100%, fit), Ctrl + mouse wheel, or the keys +, −, 0 and F. WireMind remembers the zoom level",
     "Cables in the rack view now run like in a tidy rack: from the port to the nearest cable manager (kabelgeleider), through it to a cable duct on the side of the rack, and over a cable tray to the next rack",
     "Devices right on top of each other get a short cord between them; two ports near the same cable manager get a straight cord through it; a rack without a cable manager uses the gap under each device",
     "The rack view (in Sketch and Builder) shows the cables between devices that are in a rack, from port to port, also between two racks. Copper is blue, fiber orange; HA and power cables are dashed",
