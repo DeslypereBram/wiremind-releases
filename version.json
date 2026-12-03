@@ -1,8 +1,9 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "date": "2026-12-03",
   "file": "WireMind.html",
   "notes": [
+    "Fixed: the rack view was empty after going to another tab (Diag, Builder) and back",
     "Patch cords in the rack view (Sketch and Builder): click Connect ports (or press C), then a switch port and a patch panel port. Patch panel ports are numbered like a real panel and show when they are patched",
     "Click a patch cord to change it to copper or fiber, give it a label or delete it; a patch panel lists its cords. Cords to a fiber panel are fiber",
     "Cables in the rack view no longer run to a cable manager across another device: when something is in between, they take the gap under the device",
