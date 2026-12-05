@@ -1,8 +1,11 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Print: a legend (\"Legende\") and a title block on every diagram page, laid out like the IT-1 template: the IT-1.be logo and Klant, Verantwoordelijke klant, Verantwoordelijk project, Design and Datum laatste wijziging",
+    "The legend shows the cable types used in that drawing, with their colours and line styles, plus your own extra lines (e.g. \"BLAUW: 10Gbit Fiber Patch\")",
+    "The project details are saved with the diagram (in all three tabs and in .wiremind files); you can also print with your own logo file instead of the built-in IT-1 logo",
     "Print in sections: one section per zone, or one per switch, firewall and router (a stack or HA cluster as one, with every device cabled to it). Tick which sections you want; each gets its own diagram page and its own tables, cables to devices outside the section are marked \"outside\"",
     "More to add to a print: a cover page with the contents and page numbers, a device list (name, type, model, IP, zone, rack position), rack elevations drawn unit by unit, and the patch cords per patch panel; portrait or landscape; the choices are remembered",
     "Stack import: the cables of every stack member are found now, not only member 1's. Port descriptions on member 2, 3 … that name a device in the diagram, and LLDP lines with local port 2/17 (2/1/17 on AOS-CX), become cables on that member's own port; the preview lists them as 2/17 ↔ device",
