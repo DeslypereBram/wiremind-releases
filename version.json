@@ -1,8 +1,10 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Branding button in the WireMind bar: set your logo, Verantwoordelijk project, Design and legend lines once, and every print in Sketch, Diag and Builder uses them. Klant and Verantwoordelijke klant can have a default too",
+    "In the Print dialog the defaults show greyed out; whatever you fill in for one diagram takes priority. The \"Branding defaults…\" button there opens the same settings",
     "Print: a legend (\"Legende\") and a title block on every diagram page, laid out like the IT-1 template: the IT-1.be logo and Klant, Verantwoordelijke klant, Verantwoordelijk project, Design and Datum laatste wijziging",
     "The legend shows the cable types used in that drawing, with their colours and line styles, plus your own extra lines (e.g. \"BLAUW: 10Gbit Fiber Patch\")",
     "The project details are saved with the diagram (in all three tabs and in .wiremind files); you can also print with your own logo file instead of the built-in IT-1 logo",
