@@ -1,8 +1,10 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Builder: new Overview view (next to Diagram, Rack and Configs) with everything in the design: devices by model, ports in use and free ports per switch, the cables needed by type and estimated length, SFP modules, rack space and rack accessories, and the full cable list",
+    "Cable lengths are estimated from the rack positions; \"Copy for Excel\" and \"Save as CSV\" take the whole overview along",
     "Print: when you print separate zones or switches and also \"Start with the whole diagram\", the overview page now marks each part that is printed on its own with an orange frame and the page it starts on (p. 2, p. 3 …); the legend explains the frame",
     "Branding per diagram: the Branding button now edits the branding of the diagram you have open (Klant, Verantwoordelijke klant, Verantwoordelijk project, Design, date, legend lines and logo). It is saved with that diagram and in its .wiremind file, so each customer keeps its own",
     "\"Save as my defaults\" keeps your project lead, design, legend lines and logo as defaults for diagrams that have none of their own; Klant and Verantwoordelijke klant are never shared between diagrams",
