@@ -1,8 +1,9 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Stack import: the cables of every stack member are found now, not only member 1's. Port descriptions on member 2, 3 … that name a device in the diagram, and LLDP lines with local port 2/17 (2/1/17 on AOS-CX), become cables on that member's own port; the preview lists them as 2/17 ↔ device",
     "Switch stacks from a config: an ArubaOS-Switch config with a stacking section (2920, 2930M) or an AOS-CX config with VSF members (6300) now comes in as a stack. Every member becomes its own switch in the stack, with its own model and its own ports, descriptions and VLANs (port 2/11 lands on member 2, port 11)",
     "New HPE / Aruba switch models: 2920-24G/48G (PoE+) with modules A/B, 2930M 24G/48G (PoE+) with the 4SFP+ module, CX 6300M 24G/48G (PoE), 24SFP+; the model is picked from the product number in the config (JL319A, JL322A, J9727A, JL661A, JL662A, JL658A …)",
     "AOS-CX stacks get their VSF link ports on the stack cable",
