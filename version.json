@@ -1,8 +1,10 @@
 {
-  "version": "1.10.1",
+  "version": "1.11.0",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Print in sections: one section per zone, or one per switch, firewall and router (a stack or HA cluster as one, with every device cabled to it). Tick which sections you want; each gets its own diagram page and its own tables, cables to devices outside the section are marked \"outside\"",
+    "More to add to a print: a cover page with the contents and page numbers, a device list (name, type, model, IP, zone, rack position), rack elevations drawn unit by unit, and the patch cords per patch panel; portrait or landscape; the choices are remembered",
     "Stack import: the cables of every stack member are found now, not only member 1's. Port descriptions on member 2, 3 … that name a device in the diagram, and LLDP lines with local port 2/17 (2/1/17 on AOS-CX), become cables on that member's own port; the preview lists them as 2/17 ↔ device",
     "Switch stacks from a config: an ArubaOS-Switch config with a stacking section (2920, 2930M) or an AOS-CX config with VSF members (6300) now comes in as a stack. Every member becomes its own switch in the stack, with its own model and its own ports, descriptions and VLANs (port 2/11 lands on member 2, port 11)",
     "New HPE / Aruba switch models: 2920-24G/48G (PoE+) with modules A/B, 2930M 24G/48G (PoE+) with the 4SFP+ module, CX 6300M 24G/48G (PoE), 24SFP+; the model is picked from the product number in the config (JL319A, JL322A, J9727A, JL661A, JL662A, JL658A …)",
