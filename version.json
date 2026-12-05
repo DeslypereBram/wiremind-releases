@@ -1,8 +1,11 @@
 {
-  "version": "1.9.0",
-  "date": "2026-12-03",
+  "version": "1.10.0",
+  "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Switch stacks from a config: an ArubaOS-Switch config with a stacking section (2920, 2930M) or an AOS-CX config with VSF members (6300) now comes in as a stack. Every member becomes its own switch in the stack, with its own model and its own ports, descriptions and VLANs (port 2/11 lands on member 2, port 11)",
+    "New HPE / Aruba switch models: 2920-24G/48G (PoE+) with modules A/B, 2930M 24G/48G (PoE+) with the 4SFP+ module, CX 6300M 24G/48G (PoE), 24SFP+; the model is picked from the product number in the config (JL319A, JL322A, J9727A, JL661A, JL662A, JL658A …)",
+    "AOS-CX stacks get their VSF link ports on the stack cable",
     "Collapsible side panels in Sketch, Diag and Builder: click the small arrow on the edge of a panel to fold it into a slim rail, and click the rail to open it again. Also with the keys [ (left) and ] (right), and \\ for both",
     "Works in the diagram, rack and config views; WireMind remembers per tab which panels are folded",
     "Server models: pick a brand and model for a server. HPE ProLiant first (Gen12, Gen11, Gen10 Plus and Gen10, grouped by generation), plus Dell PowerEdge, Lenovo ThinkSystem and generic rack/tower servers",
