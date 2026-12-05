@@ -1,8 +1,9 @@
 {
-  "version": "1.18.0",
+  "version": "1.18.1",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Builder fix: a switch you just placed has no model yet, so it has no ports, and a cable drawn to it got none. Now, as soon as you pick the brand or model, the cables already drawn to it get their ports: between switches the last ports, SFP first. A port that doesn't exist on the new model is moved to a free one",
     "Builder: a cable you draw between two switches now takes the last ports, SFP ports first (from the highest number down); only when no SFP port is free does it take the last free copper port. The first ports stay free for devices. A cable between two SFP ports is drawn as a fiber/DAC cable",
     "Builder: a new VLAN is carried through the network straight away: it is tagged on every cable between switches, L3 switches, firewalls and routers, and on the trunk ports towards access points and hypervisor hosts. Every switch config already creates every VLAN; now the uplinks carry it too",
     "Switch it off under Configs → All devices if you want to choose the ports yourself; Undo takes a new VLAN and its tags back in one step",
