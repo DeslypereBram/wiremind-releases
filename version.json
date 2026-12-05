@@ -1,8 +1,10 @@
 {
-  "version": "1.16.0",
+  "version": "1.17.0",
   "date": "2026-12-05",
   "file": "WireMind.html",
   "notes": [
+    "Builder: a new VLAN is carried through the network straight away: it is tagged on every cable between switches, L3 switches, firewalls and routers, and on the trunk ports towards access points and hypervisor hosts. Every switch config already creates every VLAN; now the uplinks carry it too",
+    "Switch it off under Configs → All devices if you want to choose the ports yourself; Undo takes a new VLAN and its tags back in one step",
     "Builder: new Overview view (next to Diagram, Rack and Configs) with everything in the design: devices by model, ports in use and free ports per switch, the cables needed by type and estimated length, SFP modules, rack space and rack accessories, and the full cable list",
     "Cable lengths are estimated from the rack positions; \"Copy for Excel\" and \"Save as CSV\" take the whole overview along",
     "Print: when you print separate zones or switches and also \"Start with the whole diagram\", the overview page now marks each part that is printed on its own with an orange frame and the page it starts on (p. 2, p. 3 …); the legend explains the frame",
