@@ -1,8 +1,9 @@
 {
-  "version": "1.21.0",
+  "version": "1.21.1",
   "date": "2026-12-15",
   "file": "WireMind.html",
   "notes": [
+    "Fix: the patch cord list of a patch panel (rack view, Builder and Sketch) squeezed every row to “Po…”. Each row now shows the panel port and where its cord goes, e.g. Port 1 → acc-sw-01 · Port 1, and the cord’s label if it has one",
     "Builder rack view: new button “Patch free ports to patch panels” under Patch cords. Every free copper switch port gets a patch cord to the nearest free patch panel port in the same rack, port 1 to panel port 1 and so on. Ports cabled straight to another device in the rack, and SFP ports, are skipped. Select a switch to patch only that one; Undo removes them all at once",
     "Diag and Builder have the IT-1 theme too: black, orange and silver, like in Sketch. Click the theme button (Auto › Light › Dark › IT-1) in the tab's toolbar. Each tab remembers its choice",
     "Config import reads HPE Comware switches (1910, 1920, 1950 and H3C): sysname, VLANs with their names, access, trunk and hybrid ports, Bridge-Aggregation LAGs, port descriptions, disabled ports and the management IP. Works in Sketch and Builder, and in Diag's Compare with config",
