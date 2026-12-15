@@ -1,8 +1,9 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "date": "2026-12-15",
   "file": "WireMind.html",
   "notes": [
+    "Builder rack view: new button “Patch free ports to patch panels” under Patch cords. Every free copper switch port gets a patch cord to the nearest free patch panel port in the same rack, port 1 to panel port 1 and so on. Ports cabled straight to another device in the rack, and SFP ports, are skipped. Select a switch to patch only that one; Undo removes them all at once",
     "Diag and Builder have the IT-1 theme too: black, orange and silver, like in Sketch. Click the theme button (Auto › Light › Dark › IT-1) in the tab's toolbar. Each tab remembers its choice",
     "Config import reads HPE Comware switches (1910, 1920, 1950 and H3C): sysname, VLANs with their names, access, trunk and hybrid ports, Bridge-Aggregation LAGs, port descriptions, disabled ports and the management IP. Works in Sketch and Builder, and in Diag's Compare with config",
     "New models: HPE 1920 (8G, 16G, 24G, 24G-PoE+, 48G, 48G-PoE+) and HPE 1950 (24G and 48G, with and without PoE+). Ports are named GE1/0/1 and XGE1/0/25 like on the switch",
