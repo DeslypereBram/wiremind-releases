@@ -1,12 +1,18 @@
 {
-  "version": "1.22.1",
+  "version": "1.23.0",
   "date": "2026-12-15",
   "file": "WireMind.html",
   "notes": [
-    "Fix: with a long list of changes, the update window ran off the screen and its Update button was out of sight. The window now always fits the screen: the title and the buttons stay in place and the list scrolls",
-    "The update window only shows the changes in the versions you don't have yet, newest first, each under its own version number"
+    "Patch panel pane (rack view, Builder and Sketch): “Name several ports” lets you choose which ports to name: Ports … to … (all by default), or shift-click two ports in the front view. Tick “Replace existing names” to rename ports that already have a name. A preview shows the names you’ll get, and the numbering starts at the first chosen port (port 13 → B1-13) unless you type another first number. “Clear names” removes the names of the chosen ports"
   ],
   "history": [
+    {
+      "version": "1.23.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Patch panel pane (rack view, Builder and Sketch): “Name several ports” lets you choose which ports to name: Ports … to … (all by default), or shift-click two ports in the front view. Tick “Replace existing names” to rename ports that already have a name. A preview shows the names you’ll get, and the numbering starts at the first chosen port (port 13 → B1-13) unless you type another first number. “Clear names” removes the names of the chosen ports"
+      ]
+    },
     {
       "version": "1.22.1",
       "date": "2026-12-15",
