@@ -1,11 +1,20 @@
 {
-  "version": "1.23.0",
-  "date": "2026-12-15",
+  "version": "1.24.0",
+  "date": "2026-12-16",
   "file": "WireMind.html",
   "notes": [
-    "Patch panel pane (rack view, Builder and Sketch): “Name several ports” lets you choose which ports to name: Ports … to … (all by default), or shift-click two ports in the front view. Tick “Replace existing names” to rename ports that already have a name. A preview shows the names you’ll get, and the numbering starts at the first chosen port (port 13 → B1-13) unless you type another first number. “Clear names” removes the names of the chosen ports"
+    "New rack printout (Builder and Sketch): one page per rack, the rack drawn like a real cabinet seen from the front, with the front of every device (switch ports in use in orange, patch panel ports, drive bays, UPS, PDU, cable managers, shelves) and free units marked. Beside it: tiles with height, units used and free and patch ports in use, and a table of everything in the rack from top to bottom with type, model, IP and ports in use. The legend and the IT-1 title block are at the bottom, like on the diagram pages",
+    "Print dialog: “What to print” has a new choice “Only the racks: one page per rack”. You can still add the cover page, the device list and the patch cords"
   ],
   "history": [
+    {
+      "version": "1.24.0",
+      "date": "2026-12-16",
+      "notes": [
+        "New rack printout (Builder and Sketch): one page per rack, the rack drawn like a real cabinet seen from the front, with the front of every device (switch ports in use in orange, patch panel ports, drive bays, UPS, PDU, cable managers, shelves) and free units marked. Beside it: tiles with height, units used and free and patch ports in use, and a table of everything in the rack from top to bottom with type, model, IP and ports in use. The legend and the IT-1 title block are at the bottom, like on the diagram pages",
+        "Print dialog: “What to print” has a new choice “Only the racks: one page per rack”. You can still add the cover page, the device list and the patch cords"
+      ]
+    },
     {
       "version": "1.23.0",
       "date": "2026-12-15",
