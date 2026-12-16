@@ -1,12 +1,18 @@
 {
-  "version": "1.24.0",
+  "version": "1.25.0",
   "date": "2026-12-16",
   "file": "WireMind.html",
   "notes": [
-    "New rack printout (Builder and Sketch): one page per rack, the rack drawn like a real cabinet seen from the front, with the front of every device (switch ports in use in orange, patch panel ports, drive bays, UPS, PDU, cable managers, shelves) and free units marked. Beside it: tiles with height, units used and free and patch ports in use, and a table of everything in the rack from top to bottom with type, model, IP and ports in use. The legend and the IT-1 title block are at the bottom, like on the diagram pages",
-    "Print dialog: “What to print” has a new choice “Only the racks: one page per rack”. You can still add the cover page, the device list and the patch cords"
+    "Print per zone (Builder and Sketch): new option “Per zone: which switch and port every device is connected to, and the switch uplinks”. Each zone’s pages start with two tables. “Connections to switches”: every device in the zone, grouped by switch in port order, with its switch port, the patch panel port the cable runs through (with its name), the VLANs on the port and the cable; wireless devices show their access point and its switch port, devices on a switch in another zone are marked outside. “Switch uplinks”: every link from a switch in the zone to another switch, firewall or router, with both ports, where the other end is, the VLANs and the cable"
   ],
   "history": [
+    {
+      "version": "1.25.0",
+      "date": "2026-12-16",
+      "notes": [
+        "Print per zone (Builder and Sketch): new option “Per zone: which switch and port every device is connected to, and the switch uplinks”. Each zone’s pages start with two tables. “Connections to switches”: every device in the zone, grouped by switch in port order, with its switch port, the patch panel port the cable runs through (with its name), the VLANs on the port and the cable; wireless devices show their access point and its switch port, devices on a switch in another zone are marked outside. “Switch uplinks”: every link from a switch in the zone to another switch, firewall or router, with both ports, where the other end is, the VLANs and the cable"
+      ]
+    },
     {
       "version": "1.24.0",
       "date": "2026-12-16",
