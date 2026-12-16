@@ -1,11 +1,18 @@
 {
-  "version": "1.25.0",
+  "version": "1.25.1",
   "date": "2026-12-16",
   "file": "WireMind.html",
   "notes": [
-    "Print per zone (Builder and Sketch): new option “Per zone: which switch and port every device is connected to, and the switch uplinks”. Each zone’s pages start with two tables. “Connections to switches”: every device in the zone, grouped by switch in port order, with its switch port, the patch panel port the cable runs through (with its name), the VLANs on the port and the cable; wireless devices show their access point and its switch port, devices on a switch in another zone are marked outside. “Switch uplinks”: every link from a switch in the zone to another switch, firewall or router, with both ports, where the other end is, the VLANs and the cable"
+    "Sketch in Dutch and French: texts that were still English are now translated: the hints in Verbinden and Zone mode, the stacking and HA explanations, MAC-adres, the zone panel, the print window (including “Alleen de racks” and the new per-zone option, and the device counts) and the patch panel pane. Sentences that mention Sketch by name are translated again too"
   ],
   "history": [
+    {
+      "version": "1.25.1",
+      "date": "2026-12-16",
+      "notes": [
+        "Sketch in Dutch and French: texts that were still English are now translated: the hints in Verbinden and Zone mode, the stacking and HA explanations, MAC-adres, the zone panel, the print window (including “Alleen de racks” and the new per-zone option, and the device counts) and the patch panel pane. Sentences that mention Sketch by name are translated again too"
+      ]
+    },
     {
       "version": "1.25.0",
       "date": "2026-12-16",
