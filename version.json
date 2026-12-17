@@ -1,9 +1,14 @@
 {
-  "version": "1.27.0",
+  "version": "1.28.0",
   "date": "2026-12-17",
   "file": "WireMind.html",
-  "notes": "PoE budgets in Sketch, Builder and Diag. Every PoE switch model now has its datasheet PoE budget and the PoE standard of each port (PoE, PoE+, PoE++). A PoE switch's side panel shows how much power it gives (for example 212 W of 370 W), the devices it powers per port, and warnings: over budget, above 90%, a device on a port without PoE or on a disabled port, and a device that needs more than its port gives. You can change the budget per switch (other power supply) and the draw per device; defaults are 13 W for an access point, 5 W for an IP phone and 7 W for an IP camera. A powered device shows which switch port powers it. Builder's Overview has a PoE table, and Diag's checks list the PoE problems. Dutch and French in Sketch.",
+  "notes": "Access point models with their power draw, in Sketch, Builder and Diag. Access points now have a brand and model like switches: UniFi (U6 and U7 series, E7), HP / Aruba (Instant On AP11–AP25, AP-505, AP-515, AP-635, AP-655, AP-735), Fortinet (FortiAP 221E, 231F, 23JF, 431F, 433F, 231G, 431G, 433G) and Cisco (Catalyst 9105AXI–9130AXI, CW9162I, CW9164I, CW9172I, CW9176I). Each model knows its maximum power draw from the datasheet and the PoE standard it needs (PoE, PoE+ or PoE++), plus its uplink port (1G, 2.5G, 5G or 10G). The PoE meter of the switch uses that draw, and an access point on a port that gives too little (for example a UniFi E7 on a PoE+ port) is flagged. Diag's device details show a PoE line. New port type RJ45 · 5G.",
   "history": [
+    {
+      "version": "1.28.0",
+      "date": "2026-12-17",
+      "notes": "Access point models with their power draw, in Sketch, Builder and Diag. Access points now have a brand and model like switches: UniFi (U6 and U7 series, E7), HP / Aruba (Instant On AP11–AP25, AP-505, AP-515, AP-635, AP-655, AP-735), Fortinet (FortiAP 221E, 231F, 23JF, 431F, 433F, 231G, 431G, 433G) and Cisco (Catalyst 9105AXI–9130AXI, CW9162I, CW9164I, CW9172I, CW9176I). Each model knows its maximum power draw from the datasheet and the PoE standard it needs (PoE, PoE+ or PoE++), plus its uplink port (1G, 2.5G, 5G or 10G). The PoE meter of the switch uses that draw, and an access point on a port that gives too little (for example a UniFi E7 on a PoE+ port) is flagged. Diag's device details show a PoE line. New port type RJ45 · 5G."
+    },
     {
       "version": "1.27.0",
       "date": "2026-12-17",
