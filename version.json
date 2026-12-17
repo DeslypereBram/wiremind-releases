@@ -1,9 +1,14 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "date": "2026-12-17",
   "file": "WireMind.html",
-  "notes": "Builder marks what changed since a starting point. Builder sets the starting point the first time it opens a diagram that has devices. It marks new devices, cables and zones in green (NEW) and changed devices in amber (Δ, with the changed ports). It also marks new rack items, patch panels and patch cords in the rack view. With nothing selected, the side panel shows a Changes card: the counts, a list of everything added, changed and removed (click an item to select it), and buttons to set a new starting point or stop marking. In the Print window, you can draw these marks on the printout, which then ends with a table of the changes.",
+  "notes": "PoE budgets in Sketch, Builder and Diag. Every PoE switch model now has its datasheet PoE budget and the PoE standard of each port (PoE, PoE+, PoE++). A PoE switch's side panel shows how much power it gives (for example 212 W of 370 W), the devices it powers per port, and warnings: over budget, above 90%, a device on a port without PoE or on a disabled port, and a device that needs more than its port gives. You can change the budget per switch (other power supply) and the draw per device; defaults are 13 W for an access point, 5 W for an IP phone and 7 W for an IP camera. A powered device shows which switch port powers it. Builder's Overview has a PoE table, and Diag's checks list the PoE problems. Dutch and French in Sketch.",
   "history": [
+    {
+      "version": "1.27.0",
+      "date": "2026-12-17",
+      "notes": "PoE budgets in Sketch, Builder and Diag. Every PoE switch model now has its datasheet PoE budget and the PoE standard of each port (PoE, PoE+, PoE++). A PoE switch's side panel shows how much power it gives (for example 212 W of 370 W), the devices it powers per port, and warnings: over budget, above 90%, a device on a port without PoE or on a disabled port, and a device that needs more than its port gives. You can change the budget per switch (other power supply) and the draw per device; defaults are 13 W for an access point, 5 W for an IP phone and 7 W for an IP camera. A powered device shows which switch port powers it. Builder's Overview has a PoE table, and Diag's checks list the PoE problems. Dutch and French in Sketch."
+    },
     {
       "version": "1.26.0",
       "date": "2026-12-17",
