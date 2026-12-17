@@ -1,11 +1,14 @@
 {
-  "version": "1.25.1",
-  "date": "2026-12-16",
+  "version": "1.26.0",
+  "date": "2026-12-17",
   "file": "WireMind.html",
-  "notes": [
-    "Sketch in Dutch and French: texts that were still English are now translated: the hints in Verbinden and Zone mode, the stacking and HA explanations, MAC-adres, the zone panel, the print window (including “Alleen de racks” and the new per-zone option, and the device counts) and the patch panel pane. Sentences that mention Sketch by name are translated again too"
-  ],
+  "notes": "Builder marks what changed since a starting point. Builder sets the starting point the first time it opens a diagram that has devices. It marks new devices, cables and zones in green (NEW) and changed devices in amber (Δ, with the changed ports). It also marks new rack items, patch panels and patch cords in the rack view. With nothing selected, the side panel shows a Changes card: the counts, a list of everything added, changed and removed (click an item to select it), and buttons to set a new starting point or stop marking. In the Print window, you can draw these marks on the printout, which then ends with a table of the changes.",
   "history": [
+    {
+      "version": "1.26.0",
+      "date": "2026-12-17",
+      "notes": "Builder marks what changed since a starting point. Builder sets the starting point the first time it opens a diagram that has devices. It marks new devices, cables and zones in green (NEW) and changed devices in amber (Δ, with the changed ports). It also marks new rack items, patch panels and patch cords in the rack view. With nothing selected, the side panel shows a Changes card: the counts, a list of everything added, changed and removed (click an item to select it), and buttons to set a new starting point or stop marking. In the Print window, you can draw these marks on the printout, which then ends with a table of the changes."
+    },
     {
       "version": "1.25.1",
       "date": "2026-12-16",
