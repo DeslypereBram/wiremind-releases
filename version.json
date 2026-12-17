@@ -1,9 +1,14 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "date": "2026-12-17",
   "file": "WireMind.html",
-  "notes": "Access point models with their power draw, in Sketch, Builder and Diag. Access points now have a brand and model like switches: UniFi (U6 and U7 series, E7), HP / Aruba (Instant On AP11–AP25, AP-505, AP-515, AP-635, AP-655, AP-735), Fortinet (FortiAP 221E, 231F, 23JF, 431F, 433F, 231G, 431G, 433G) and Cisco (Catalyst 9105AXI–9130AXI, CW9162I, CW9164I, CW9172I, CW9176I). Each model knows its maximum power draw from the datasheet and the PoE standard it needs (PoE, PoE+ or PoE++), plus its uplink port (1G, 2.5G, 5G or 10G). The PoE meter of the switch uses that draw, and an access point on a port that gives too little (for example a UniFi E7 on a PoE+ port) is flagged. Diag's device details show a PoE line. New port type RJ45 · 5G.",
+  "notes": "Builder cables access points to a PoE switch by itself. When you drop an access point into a zone, or drag one into a zone, and it has no cable yet, Builder connects it to a switch in that zone (or the zone around it). The switch must have a free PoE port of the standard the access point needs and enough PoE budget left. If several switches qualify, Builder uses the one with the most power left. It takes the weakest port that is still enough, so PoE++ ports stay free. If the zone has no switch, or none with room, a window lists the PoE switches of the access point's brand. For each it shows the PoE budget, the PoE ports and how many access points like this one it can power, and it recommends one. Builder adds the chosen switch to the zone next to the access point and cables it. You can turn this off under Configs → All devices.",
   "history": [
+    {
+      "version": "1.29.0",
+      "date": "2026-12-17",
+      "notes": "Builder cables access points to a PoE switch by itself. When you drop an access point into a zone, or drag one into a zone, and it has no cable yet, Builder connects it to a switch in that zone (or the zone around it). The switch must have a free PoE port of the standard the access point needs and enough PoE budget left. If several switches qualify, Builder uses the one with the most power left. It takes the weakest port that is still enough, so PoE++ ports stay free. If the zone has no switch, or none with room, a window lists the PoE switches of the access point's brand. For each it shows the PoE budget, the PoE ports and how many access points like this one it can power, and it recommends one. Builder adds the chosen switch to the zone next to the access point and cables it. You can turn this off under Configs → All devices."
+    },
     {
       "version": "1.28.0",
       "date": "2026-12-17",
