@@ -1,9 +1,14 @@
 {
-  "version": "1.30.0",
+  "version": "1.31.0",
   "date": "2026-12-18",
   "file": "WireMind.html",
-  "notes": "New cable type: DAC (direct attach copper), in Sketch, Builder and Diag. Choose it like any other cable type. It is drawn as a black dash-dot line on the diagram, appears in the on-screen and printed legend, and is shown in the rack view. When you draw a DAC cable, the switch ports picked for it are SFP ports. Builder's Overview lists it as a DAC cable with the SFP type and a length from the rack positions, and no SFP modules are counted for it. Diag warns when a DAC cable is on a copper (RJ45) port. Dutch and French in Sketch.",
+  "notes": "Devices on shelves, in the rack view of Sketch and Builder. A shelf now has places side by side, 2 by default and 1 to 4 if you choose. To place a device, drag it onto a free place on the shelf. You can also pick it per place in the shelf's side panel, or choose the shelf in the device's panel. Devices that are not rack-mountable (desktops, printers, access points, tower servers) are listed under 'For a shelf' and can only go on a shelf; rack-mountable ones such as modems and routers can go on a shelf too. Devices on a shelf keep their cables and patch cords in the rack view, move with the shelf, and come off it when the shelf is removed. The rack printout draws them on the shelf and lists them as 'on shelf'. Dutch and French in Sketch.",
   "history": [
+    {
+      "version": "1.31.0",
+      "date": "2026-12-18",
+      "notes": "Devices on shelves, in the rack view of Sketch and Builder. A shelf now has places side by side, 2 by default and 1 to 4 if you choose. To place a device, drag it onto a free place on the shelf. You can also pick it per place in the shelf's side panel, or choose the shelf in the device's panel. Devices that are not rack-mountable (desktops, printers, access points, tower servers) are listed under 'For a shelf' and can only go on a shelf; rack-mountable ones such as modems and routers can go on a shelf too. Devices on a shelf keep their cables and patch cords in the rack view, move with the shelf, and come off it when the shelf is removed. The rack printout draws them on the shelf and lists them as 'on shelf'. Dutch and French in Sketch."
+    },
     {
       "version": "1.30.0",
       "date": "2026-12-18",
