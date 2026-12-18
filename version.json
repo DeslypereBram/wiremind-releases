@@ -1,9 +1,14 @@
 {
-  "version": "1.29.0",
-  "date": "2026-12-17",
+  "version": "1.30.0",
+  "date": "2026-12-18",
   "file": "WireMind.html",
-  "notes": "Builder cables access points to a PoE switch by itself. When you drop an access point into a zone, or drag one into a zone, and it has no cable yet, Builder connects it to a switch in that zone (or the zone around it). The switch must have a free PoE port of the standard the access point needs and enough PoE budget left. If several switches qualify, Builder uses the one with the most power left. It takes the weakest port that is still enough, so PoE++ ports stay free. If the zone has no switch, or none with room, a window lists the PoE switches of the access point's brand. For each it shows the PoE budget, the PoE ports and how many access points like this one it can power, and it recommends one. Builder adds the chosen switch to the zone next to the access point and cables it. You can turn this off under Configs → All devices.",
+  "notes": "New cable type: DAC (direct attach copper), in Sketch, Builder and Diag. Choose it like any other cable type. It is drawn as a black dash-dot line on the diagram, appears in the on-screen and printed legend, and is shown in the rack view. When you draw a DAC cable, the switch ports picked for it are SFP ports. Builder's Overview lists it as a DAC cable with the SFP type and a length from the rack positions, and no SFP modules are counted for it. Diag warns when a DAC cable is on a copper (RJ45) port. Dutch and French in Sketch.",
   "history": [
+    {
+      "version": "1.30.0",
+      "date": "2026-12-18",
+      "notes": "New cable type: DAC (direct attach copper), in Sketch, Builder and Diag. Choose it like any other cable type. It is drawn as a black dash-dot line on the diagram, appears in the on-screen and printed legend, and is shown in the rack view. When you draw a DAC cable, the switch ports picked for it are SFP ports. Builder's Overview lists it as a DAC cable with the SFP type and a length from the rack positions, and no SFP modules are counted for it. Diag warns when a DAC cable is on a copper (RJ45) port. Dutch and French in Sketch."
+    },
     {
       "version": "1.29.0",
       "date": "2026-12-17",
