@@ -1,9 +1,14 @@
 {
-  "version": "1.31.0",
-  "date": "2026-12-18",
+  "version": "1.32.0",
+  "date": "2026-12-19",
   "file": "WireMind.html",
-  "notes": "Devices on shelves, in the rack view of Sketch and Builder. A shelf now has places side by side, 2 by default and 1 to 4 if you choose. To place a device, drag it onto a free place on the shelf. You can also pick it per place in the shelf's side panel, or choose the shelf in the device's panel. Devices that are not rack-mountable (desktops, printers, access points, tower servers) are listed under 'For a shelf' and can only go on a shelf; rack-mountable ones such as modems and routers can go on a shelf too. Devices on a shelf keep their cables and patch cords in the rack view, move with the shelf, and come off it when the shelf is removed. The rack printout draws them on the shelf and lists them as 'on shelf'. Dutch and French in Sketch.",
+  "notes": "The power draw of an access point (or phone, camera or other PoE device) is easier to find and change, in Sketch, Builder and Diag. A 'Power (PoE)' section now sits right under the model, showing the draw in use and where it comes from (datasheet, typical value or your own). Type the measured value or the supplier's figure (14,5 works too), and go back with 'Use the datasheet value'. On a PoE switch you can now also type each device's draw straight in its PoE table. Each change is one Undo.",
   "history": [
+    {
+      "version": "1.32.0",
+      "date": "2026-12-19",
+      "notes": "The power draw of an access point (or phone, camera or other PoE device) is easier to find and change, in Sketch, Builder and Diag. A 'Power (PoE)' section now sits right under the model, showing the draw in use and where it comes from (datasheet, typical value or your own). Type the measured value or the supplier's figure (14,5 works too), and go back with 'Use the datasheet value'. On a PoE switch you can now also type each device's draw straight in its PoE table. Each change is one Undo."
+    },
     {
       "version": "1.31.0",
       "date": "2026-12-18",
