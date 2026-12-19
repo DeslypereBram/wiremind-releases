@@ -1,9 +1,14 @@
 {
-  "version": "1.33.0",
+  "version": "1.33.1",
   "date": "2026-12-19",
   "file": "WireMind.html",
-  "notes": "Builder can add several devices at once. Use 'Add several…' at the top of the device library. Choose the type, brand and model and how many (up to 64). Set a name and first number; numbering continues after the names that already exist, such as AP-02, AP-03 and so on. Add an optional first IP address that counts up, and the zone to place them in. They are laid out side by side in the zone, and the zone grows when needed. You can cable them all at once: to the best switch in the zone (for access points and other PoE devices this checks PoE ports and power left) or to a switch you choose. Devices that don't fit are reported. One Undo removes the whole batch.",
+  "notes": "Builder: the 'Add several…' button at the top of the device library now has the accent colour, so it's easier to spot.",
   "history": [
+    {
+      "version": "1.33.1",
+      "date": "2026-12-19",
+      "notes": "Builder: the 'Add several…' button at the top of the device library now has the accent colour, so it's easier to spot."
+    },
     {
       "version": "1.33.0",
       "date": "2026-12-19",
