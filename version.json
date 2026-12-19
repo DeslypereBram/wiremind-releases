@@ -1,9 +1,14 @@
 {
-  "version": "1.34.0",
+  "version": "1.35.0",
   "date": "2026-12-19",
   "file": "WireMind.html",
-  "notes": "Builder, Add several: two new choices under 'Cable to'. 'A new PoE switch…' (or 'A new switch…' for devices without PoE) adds the devices, then opens the switch picker. It lists the switches per brand with how many of the new devices each can power or connect, recommends one, places it next to them and cables them all. Gateways and firewalls with PoE ports, such as the UniFi Dream Machine SE, can now be chosen as well. They also count as the 'best switch in the zone', including when you drop a single access point in a zone.",
+  "notes": "Builder: uplinks between zones. A switch's side panel has an 'Uplinks' section listing its current uplinks to switches, firewalls and routers; click one to select the cable. Under 'Connect uplink to' you pick a switch, L3 switch, firewall or router in another zone, grouped per zone. The likely core switch is preselected. Builder picks the ports, SFP and last ports first. Between two SFP ports the cable becomes fiber, otherwise copper Ethernet, and you can change it on the cable. One Undo removes it.",
   "history": [
+    {
+      "version": "1.35.0",
+      "date": "2026-12-19",
+      "notes": "Builder: uplinks between zones. A switch's side panel has an 'Uplinks' section listing its current uplinks to switches, firewalls and routers; click one to select the cable. Under 'Connect uplink to' you pick a switch, L3 switch, firewall or router in another zone, grouped per zone. The likely core switch is preselected. Builder picks the ports, SFP and last ports first. Between two SFP ports the cable becomes fiber, otherwise copper Ethernet, and you can change it on the cable. One Undo removes it."
+    },
     {
       "version": "1.34.0",
       "date": "2026-12-19",
