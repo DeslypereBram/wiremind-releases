@@ -1,9 +1,14 @@
 {
-  "version": "1.32.0",
+  "version": "1.33.0",
   "date": "2026-12-19",
   "file": "WireMind.html",
-  "notes": "The power draw of an access point (or phone, camera or other PoE device) is easier to find and change, in Sketch, Builder and Diag. A 'Power (PoE)' section now sits right under the model, showing the draw in use and where it comes from (datasheet, typical value or your own). Type the measured value or the supplier's figure (14,5 works too), and go back with 'Use the datasheet value'. On a PoE switch you can now also type each device's draw straight in its PoE table. Each change is one Undo.",
+  "notes": "Builder can add several devices at once. Use 'Add several…' at the top of the device library. Choose the type, brand and model and how many (up to 64). Set a name and first number; numbering continues after the names that already exist, such as AP-02, AP-03 and so on. Add an optional first IP address that counts up, and the zone to place them in. They are laid out side by side in the zone, and the zone grows when needed. You can cable them all at once: to the best switch in the zone (for access points and other PoE devices this checks PoE ports and power left) or to a switch you choose. Devices that don't fit are reported. One Undo removes the whole batch.",
   "history": [
+    {
+      "version": "1.33.0",
+      "date": "2026-12-19",
+      "notes": "Builder can add several devices at once. Use 'Add several…' at the top of the device library. Choose the type, brand and model and how many (up to 64). Set a name and first number; numbering continues after the names that already exist, such as AP-02, AP-03 and so on. Add an optional first IP address that counts up, and the zone to place them in. They are laid out side by side in the zone, and the zone grows when needed. You can cable them all at once: to the best switch in the zone (for access points and other PoE devices this checks PoE ports and power left) or to a switch you choose. Devices that don't fit are reported. One Undo removes the whole batch."
+    },
     {
       "version": "1.32.0",
       "date": "2026-12-19",
