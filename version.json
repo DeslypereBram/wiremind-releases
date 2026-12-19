@@ -1,9 +1,14 @@
 {
-  "version": "1.35.0",
+  "version": "1.35.1",
   "date": "2026-12-19",
   "file": "WireMind.html",
-  "notes": "Builder: uplinks between zones. A switch's side panel has an 'Uplinks' section listing its current uplinks to switches, firewalls and routers; click one to select the cable. Under 'Connect uplink to' you pick a switch, L3 switch, firewall or router in another zone, grouped per zone. The likely core switch is preselected. Builder picks the ports, SFP and last ports first. Between two SFP ports the cable becomes fiber, otherwise copper Ethernet, and you can change it on the cable. One Undo removes it.",
+  "notes": "Builder fix: an uplink between two switches could get an SFP port on one side and a copper port on the other. This happened when the other switch had no free SFP port left, and the cable was then called copper. Builder now picks both ports together: SFP at both ends (fiber) when both switches have a free SFP port, otherwise copper at both ends. It tells you which switch has no SFP port left. The same applies when you draw a cable by hand between switches, firewalls or routers. An uplink made earlier with mismatched ports stays as it is; remove it and connect it again.",
   "history": [
+    {
+      "version": "1.35.1",
+      "date": "2026-12-19",
+      "notes": "Builder fix: an uplink between two switches could get an SFP port on one side and a copper port on the other. This happened when the other switch had no free SFP port left, and the cable was then called copper. Builder now picks both ports together: SFP at both ends (fiber) when both switches have a free SFP port, otherwise copper at both ends. It tells you which switch has no SFP port left. The same applies when you draw a cable by hand between switches, firewalls or routers. An uplink made earlier with mismatched ports stays as it is; remove it and connect it again."
+    },
     {
       "version": "1.35.0",
       "date": "2026-12-19",
