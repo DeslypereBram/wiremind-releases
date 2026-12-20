@@ -1,9 +1,14 @@
 {
-  "version": "1.35.1",
-  "date": "2026-12-19",
+  "version": "1.36.0",
+  "date": "2026-12-20",
   "file": "WireMind.html",
-  "notes": "Builder fix: an uplink between two switches could get an SFP port on one side and a copper port on the other. This happened when the other switch had no free SFP port left, and the cable was then called copper. Builder now picks both ports together: SFP at both ends (fiber) when both switches have a free SFP port, otherwise copper at both ends. It tells you which switch has no SFP port left. The same applies when you draw a cable by hand between switches, firewalls or routers. An uplink made earlier with mismatched ports stays as it is; remove it and connect it again.",
+  "notes": "Colours for copper (UTP) cables, in Sketch, Builder and Diag. In the side panel of an Ethernet or Trunk cable, pick a colour: grey, blue, yellow, green, red, orange, purple, pink, black or white; 'Standard' keeps the normal look. The cable is drawn in that colour on the diagram, in the rack view and on the printout. The printed legend gets a line per colour, such as 'Ethernet (koper) · blauw'. Copper patch cords in the rack view can get a colour too. Builder's Overview counts copper cables and patch cords per colour. Fiber and DAC keep their own look. Dutch and French in Sketch.",
   "history": [
+    {
+      "version": "1.36.0",
+      "date": "2026-12-20",
+      "notes": "Colours for copper (UTP) cables, in Sketch, Builder and Diag. In the side panel of an Ethernet or Trunk cable, pick a colour: grey, blue, yellow, green, red, orange, purple, pink, black or white; 'Standard' keeps the normal look. The cable is drawn in that colour on the diagram, in the rack view and on the printout. The printed legend gets a line per colour, such as 'Ethernet (koper) · blauw'. Copper patch cords in the rack view can get a colour too. Builder's Overview counts copper cables and patch cords per colour. Fiber and DAC keep their own look. Dutch and French in Sketch."
+    },
     {
       "version": "1.35.1",
       "date": "2026-12-19",
