@@ -1,9 +1,14 @@
 {
-  "version": "1.37.0",
+  "version": "1.38.0",
   "date": "2026-12-21",
   "file": "WireMind.html",
-  "notes": "Planned devices and cables, in Sketch, Builder and Diag. Tick 'Planned · not deployed yet' in a device's side panel, or 'Planned · not laid yet' on a cable. A planned device is drawn faded with a dashed outline and a purple PLANNED tag, and its cables are dashed; cables to a planned device count as planned too. With nothing selected, the side panel lists everything still to deploy, and 'Mark all as in use' clears it once the work is done. The printout shows the same marks with a legend entry. Builder's Overview has a 'Still to be implemented' table with planned devices per model and planned cables per type, and 'Add several…' can add devices as planned. Diag's checks show how many items are still planned. Dutch and French in Sketch.",
+  "notes": "Planned work only, in print and in Builder's Overview. In Sketch, Builder and Diag, the Print window has a new choice under 'What to print': 'Only what is planned (not deployed yet)'. It prints the planned devices and cables, plus the existing devices they connect to for context. The cable list and device list then cover only the planned items, and 'Start with the whole diagram' is switched off for it. Builder's Overview has a checkbox 'Only what is planned' that filters the devices, ports, PoE and cables to order, including Copy for Excel and Save as CSV.",
   "history": [
+    {
+      "version": "1.38.0",
+      "date": "2026-12-21",
+      "notes": "Planned work only, in print and in Builder's Overview. In Sketch, Builder and Diag, the Print window has a new choice under 'What to print': 'Only what is planned (not deployed yet)'. It prints the planned devices and cables, plus the existing devices they connect to for context. The cable list and device list then cover only the planned items, and 'Start with the whole diagram' is switched off for it. Builder's Overview has a checkbox 'Only what is planned' that filters the devices, ports, PoE and cables to order, including Copy for Excel and Save as CSV."
+    },
     {
       "version": "1.37.0",
       "date": "2026-12-21",
